@@ -1,13 +1,8 @@
 # Microsoft Excel – Automated Image Resizing to Cell Dimensions
 
-Automatically resize and center pictures within Excel cells or merged cells while maintaining their original aspect ratios.
+Automatically resize and center selected pictures within Excel cells, including merged cells, while maintaining their original aspect ratios. Designed to be stored in Excel's Personal Macro Workbook (PERSONAL.XLSB), allowing you to use the automation across multiple workbooks without installing the macro individually.
 
-## Overview
-
-This VBA automation resizes selected images to fit within their corresponding Excel cells, including merged cells.
-
-The macro is designed to be stored in Excel's **Personal Macro Workbook (PERSONAL.XLSB)**, allowing you to use the same functionality across multiple Excel workbooks without having to install the macro individually in each file.
-
+Click the thumbnail to watch on YouTube.
 [![Watch the video](https://img.youtube.com/vi/QV_7ZsoOuDw/maxresdefault.jpg)](https://www.youtube.com/watch?v=QV_7ZsoOuDw)
 
 ## Features
