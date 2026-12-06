@@ -2,7 +2,7 @@
 
 Automatically resize and center selected pictures within Excel cells, including merged cells, while maintaining their original aspect ratios. Designed to be stored in Excel's Personal Macro Workbook (PERSONAL.XLSB), allowing you to use the automation across multiple workbooks without installing the macro individually.
 
-Click the thumbnail to watch on YouTube.
+Click the thumbnail to watch the demo on YouTube.
 [![Watch the video](https://img.youtube.com/vi/QV_7ZsoOuDw/maxresdefault.jpg)](https://www.youtube.com/watch?v=QV_7ZsoOuDw)
 
 ## Features
