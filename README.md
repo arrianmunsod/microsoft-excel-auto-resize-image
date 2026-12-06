@@ -8,6 +8,8 @@ This VBA automation resizes selected images to fit within their corresponding Ex
 
 The macro is designed to be stored in Excel's **Personal Macro Workbook (PERSONAL.XLSB)**, allowing you to use the same functionality across multiple Excel workbooks without having to install the macro individually in each file.
 
+[![Watch the video](https://img.youtube.com/vi/QV_7ZsoOuDw/maxresdefault.jpg)](https://www.youtube.com/watch?v=QV_7ZsoOuDw)
+
 ## Features
 
 - Automatically resizes pictures to fit within cell dimensions.
